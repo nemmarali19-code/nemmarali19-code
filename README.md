@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Mohamed Ali Nemmar — Bachelor Informatique Epitech Paris | Génie Civil → Tech" width="100%" />
+  <img src="./banner_v2.png" alt="Mohamed Ali Nemmar — Epitech Paris • Tech" width="100%" />
 </p>
 
 <h2 align="center">Salut, moi c'est Mohamed Ali Nemmar 👋</h2>
